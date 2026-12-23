@@ -1,0 +1,56 @@
+==================
+Methods and blocks
+==================
+
+class Example {
+  static dyn test(int size) { return this.value; }
+}
+
+---
+
+(source_file
+  (keyword)
+  (identifier)
+  (block
+    (keyword)
+    (builtin_type)
+    (identifier)
+    (parentheses (builtin_type) (identifier))
+    (block (keyword) (receiver) (identifier))))
+
+==================
+Tables, strings and numeric literals
+==================
+
+// config
+{ key: "a\n", values: [0xFF_FFL, 1_000, 1.2e-3D, true, null] }
+
+---
+
+(source_file
+  (comment)
+  (block
+    (identifier)
+    (string (escape))
+    (identifier)
+    (array (number) (number) (number) (literal) (literal))))
+
+==================
+Unicode and operators
+==================
+
+/* values */
+dyn размер = n -> n >>> 2;
+
+---
+
+(source_file
+  (comment)
+  (builtin_type)
+  (identifier)
+  (operator)
+  (identifier)
+  (operator)
+  (identifier)
+  (operator)
+  (number))

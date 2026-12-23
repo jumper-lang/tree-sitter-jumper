@@ -1,0 +1,11 @@
+/build/
+/target/
+/node_modules/
+*.wasm
+*.dll
+*.so
+*.dylib
+/.idea/
+/.vscode/
+/.zed/
+.DS_Store
